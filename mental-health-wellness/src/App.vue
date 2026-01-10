@@ -1,25 +1,30 @@
-<script setup>
-import { RouterView } from 'vue-router'
-import Navbar from './components/Navbar.vue'
-</script>
-
 <template>
-  <div id="app-layout">
-    <Navbar />
+  <div id="app">
+    <nav>
+      <router-link to="/">Home</router-link> |
+      <router-link to="/breathing">Breathing</router-link> |
+      <router-link to="/wellness">Wellness</router-link> |
+      <router-link to="/ai-support">AI Support</router-link>
+    </nav>
 
-    <main class="content">
-      <RouterView />
-    </main>
+    <hr />
+
+    <router-view></router-view>
   </div>
 </template>
 
 <style>
-/* Global styles for your lab project */
-body {
-  font-family: sans-serif;
-  margin: 0;
-}
-.content {
+nav {
   padding: 20px;
+  background-color: #f4f4f4;
+}
+nav a {
+  margin-right: 15px;
+  text-decoration: none;
+  color: #42b983;
+  font-weight: bold;
+}
+nav a.router-link-exact-active {
+  color: #35495e;
 }
 </style>

@@ -1,31 +1,25 @@
 import { createRouter, createWebHistory } from 'vue-router'
 
-// Import the page components you created in Activity 4
-import Home from '../views/Home.vue'
-import Breathing from '../views/Breathing.vue'
-import Wellness from '../views/Wellness.vue'
-import AiSupport from '../views/AiSupport.vue'
-
 const routes = [
-  { 
-    path: '/', 
+  {
+    path: '/',
     name: 'home',
-    component: Home 
+    component: () => import('../views/Home.vue')
   },
-  { 
-    path: '/breathing', 
+  {
+    path: '/breathing',
     name: 'breathing',
-    component: Breathing 
+    component: () => import('../views/Breathing.vue')
   },
-  { 
-    path: '/wellness', 
+  {
+    path: '/wellness',
     name: 'wellness',
-    component: Wellness 
+    component: () => import('../views/Wellness.vue')
   },
-  { 
-    path: '/ai-support', 
+  {
+    path: '/ai-support',
     name: 'ai-support',
-    component: AiSupport 
+    component: () => import('../views/AiSupport.vue')
   }
 ]
 

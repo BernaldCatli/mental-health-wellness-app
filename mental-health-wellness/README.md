@@ -1,5 +1,6 @@
 👤 Developer
-[Your Name] – Software Engineering Student
+[Bernald Catli] – Computer Science student
+
 
 📖 Project Description
 A wellness awareness website designed to provide users with immediate mental health tools. The application features guided breathing exercises, wellness habit tracking, and a dedicated AI-powered support section for providing supportive messages to users in need.
